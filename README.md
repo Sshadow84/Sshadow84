@@ -1,13 +1,19 @@
-<!-- 🌊 Баннер -->
+<!-- 🌊 Header Banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header"/>
 </p>
 
-# 👋 Hi, I’m Sshadow84  
+# Hello there! I’m Sshadow84 👋  
 
-### 🚀 About Me
 💻 DevOps / Blockchain Validator / Fullstack Developer  
 🌐 [Telegram](https://t.me/rudija)  
+
+---
+
+## 🖊️ About Me
+- 🔭 I’m currently working on blockchain validator setups, monitoring scripts, and server automation.  
+- 🌱 I’m exploring advanced DevOps tooling & node infrastructure.  
+- ⚡ Fun fact: I enjoy writing guides for complex node setups and monitoring tools.  
 
 ---
 
@@ -20,15 +26,10 @@
 
 ---
 
-## 📊 Stats
+## 📊 GitHub Stats
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Sshadow84&show_icons=true&theme=radical)  
-![Streak](https://streak-stats.demolab.com?user=Sshadow84&theme=radical)  
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sshadow84&layout=compact&theme=radical)  
-
----
-
-## 🏆 GitHub Trophies
-![trophy](https://github-profile-trophy.vercel.app/?username=Sshadow84&theme=onedark)
+![GitHub Streak](https://streak-stats.demolab.com?user=Sshadow84&theme=radical)  
 
 ---
 
@@ -37,7 +38,12 @@
 
 ---
 
-## 📖 Featured Projects
+## 🏆 Achievements
+![trophy](https://github-profile-trophy.vercel.app/?username=Sshadow84&theme=onedark)
+
+---
+
+## 🚀 Featured Projects
 
 | Project | Description |  
 |---------|-------------|  
@@ -47,12 +53,18 @@
 
 ---
 
-## 🚀 Visitor Counter
+## 🌐 Connect with Me
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rudija)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Sshadow84)
+
+---
+
+## 👀 Visitor Counter
 ![visitors](https://komarev.com/ghpvc/?username=Sshadow84&color=blue)
 
 ---
 
-<!-- 🌊 Футер -->
+<!-- 🌊 Footer Banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </p>
