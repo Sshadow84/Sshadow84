@@ -1,35 +1,35 @@
-<!-- 🌊 Header Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header"/>
-</p>
-
-# Hello there! I’m Sshadow84 👋  
+# Hello there! 👋 I am Sshadow84 ⚡
 
 💻 DevOps / Blockchain Validator / Fullstack Developer  
 🌐 [Telegram](https://t.me/rudija)  
 
 ---
 
-## 🖊️ About Me
-- 🔭 I’m currently working on blockchain validator setups, monitoring scripts, and server automation.  
-- 🌱 I’m exploring advanced DevOps tooling & node infrastructure.  
-- ⚡ Fun fact: I enjoy writing guides for complex node setups and monitoring tools.  
+## 📊 Contribution Graph
+![Sshadow84's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Sshadow84&theme=tokyo-night)
 
 ---
 
-## 📌 Tech Stack
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=flat)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black&style=flat)
-![Go](https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white&style=flat)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white&style=flat)
+## 🚀 My Active Projects
+
+| Project | Issues 🐛 | PRs 🔥 | Closed PRs ✅ |
+|---------|-----------|--------|---------------|
+| [server-toolkit](https://github.com/Sshadow84/server-toolkit) | ![GitHub issues](https://img.shields.io/github/issues/Sshadow84/server-toolkit) | ![GitHub pull requests](https://img.shields.io/github/issues-pr/Sshadow84/server-toolkit) | ![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed/Sshadow84/server-toolkit) |
+| [aztec-monitoring-script-main](https://github.com/Sshadow84/aztec-monitoring-script-main) | ![GitHub issues](https://img.shields.io/github/issues/Sshadow84/aztec-monitoring-script-main) | ![GitHub pull requests](https://img.shields.io/github/issues-pr/Sshadow84/aztec-monitoring-script-main) | ![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed/Sshadow84/aztec-monitoring-script-main) |
+| [crypto-bot](https://github.com/Sshadow84/crypto-bot) | ![GitHub issues](https://img.shields.io/github/issues/Sshadow84/crypto-bot) | ![GitHub pull requests](https://img.shields.io/github/issues-pr/Sshadow84/crypto-bot) | ![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed/Sshadow84/crypto-bot) |
 
 ---
 
-## 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Sshadow84&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sshadow84&layout=compact&theme=radical)  
-![GitHub Streak](https://streak-stats.demolab.com?user=Sshadow84&theme=radical)  
+## 🌐 Connect with Me 🤝
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rudija)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Sshadow84)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/ochafrin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+
+---
+
+## 🏆 My Badges & Achievements
+![trophy](https://github-profile-trophy.vercel.app/?username=Sshadow84&theme=onedark&column=4)
 
 ---
 
@@ -38,33 +38,5 @@
 
 ---
 
-## 🏆 Achievements
-![trophy](https://github-profile-trophy.vercel.app/?username=Sshadow84&theme=onedark)
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description |  
-|---------|-------------|  
-| [server-toolkit](https://github.com/Sshadow84/server-toolkit) <br> ![Bash](https://img.shields.io/badge/-Bash-black?logo=gnubash) | 🛠️ Toolkit for Linux server management |  
-| [aztec-monitoring-script-main](https://github.com/Sshadow84/aztec-monitoring-script-main) <br> ![Blockchain](https://img.shields.io/badge/-Blockchain-blue?logo=ethereum) | ⛓️ Monitoring script for Aztec nodes |  
-| [crypto-bot](https://github.com/Sshadow84/crypto-bot) <br> ![Telegram](https://img.shields.io/badge/-Telegram-blue?logo=telegram) | 🤖 Telegram bot for crypto monitoring |  
-
----
-
-## 🌐 Connect with Me
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rudija)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Sshadow84)
-
----
-
 ## 👀 Visitor Counter
 ![visitors](https://komarev.com/ghpvc/?username=Sshadow84&color=blue)
-
----
-
-<!-- 🌊 Footer Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</p>
