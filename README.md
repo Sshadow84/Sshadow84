@@ -1,6 +1,6 @@
 <!-- 🌊 Баннер -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&height=120&section=header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header"/>
 </p>
 
 # 👋 Hi, I’m Sshadow84  
@@ -27,14 +27,32 @@
 
 ---
 
-## 🚀 Projects
-- [server-toolkit](https://github.com/Sshadow84/server-toolkit) — 🛠️ Toolkit for Linux server management  
-- [aztec-monitoring-script-main](https://github.com/Sshadow84/aztec-monitoring-script-main) — ⛓️ Monitoring script for Aztec nodes  
-- [crypto-bot](https://github.com/Sshadow84/crypto-bot) — 🤖 Telegram bot for crypto monitoring  
+## 🏆 GitHub Trophies
+![trophy](https://github-profile-trophy.vercel.app/?username=Sshadow84&theme=onedark)
+
+---
+
+## 🐍 Contribution Snake
+![Snake animation](https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg)
+
+---
+
+## 📖 Featured Projects
+
+| Project | Description |  
+|---------|-------------|  
+| [server-toolkit](https://github.com/Sshadow84/server-toolkit) <br> ![Bash](https://img.shields.io/badge/-Bash-black?logo=gnubash) | 🛠️ Toolkit for Linux server management |  
+| [aztec-monitoring-script-main](https://github.com/Sshadow84/aztec-monitoring-script-main) <br> ![Blockchain](https://img.shields.io/badge/-Blockchain-blue?logo=ethereum) | ⛓️ Monitoring script for Aztec nodes |  
+| [crypto-bot](https://github.com/Sshadow84/crypto-bot) <br> ![Telegram](https://img.shields.io/badge/-Telegram-blue?logo=telegram) | 🤖 Telegram bot for crypto monitoring |  
+
+---
+
+## 🚀 Visitor Counter
+![visitors](https://komarev.com/ghpvc/?username=Sshadow84&color=blue)
 
 ---
 
 <!-- 🌊 Футер -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&height=100&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </p>
